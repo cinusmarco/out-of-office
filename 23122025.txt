@@ -1,12 +1,17 @@
-Logbuch des Wissenschaftlichen Lieutenants, Sternzeit -297023.49036022316
+Logbuch des Wissenschaftsoffiziers, Sternzeit -297023.49036022316
 
-Die Besatzung und der Wissenschaftliche Lieutenant befinden sich derzeit in einer kritischen Außenbeobachtungsmission.
+Gegenwärtig befinden sich die Besatzung der FDM-8107 und der Wissenschaftsoffizier auf einer kritischen Außenbeobachtungsmission.
 
-Das primäre Ziel besteht in einer anthropologischen Studie des terranischen Feiertags "Weihnachten": ein komplexes soziokulturelles Phänomen, das die vorübergehende Aussetzung ordentlicher produktiver Aktivitäten zugunsten von Gemeinschafts-Aggregationsprotokollen vorsieht. Die Analyse konzentriert sich auf die massive Verteilung von Artefakten und die Verstärkung von Ressourcenaustauschsystemen, wobei überwacht wird, wie der Transfer materieller Güter die biosozialen Bindungen und Affinitätshierarchien zwischen den empfindungsfähigen Einheiten des Planeten beeinflusst.
+Das Primärziel besteht in einer anthropologischen Studie des terrestrischen Festes "Weihnachten" in den Einrichtungen einer dem Lieutenant bisher unbekannten Sozialformation: 
+ein komplexes soziokulturelles Phänomen, das die vorübergehende Aussetzung der gewöhnlichen produktiven Aktivitäten zugunsten von gemeinschaftlichen Aggregationsprotokollen vorsieht. 
+Die Analyse konzentriert sich auf die massive Verteilung von Artefakten und die Optimierung von Ressourcenaustauschsystemen, wobei überwacht wird, wie der Transfer materieller Güter die biosozialen Bindungen und Affinitätshierarchien zwischen den denkenden Einheiten des Planeten beeinflusst. 
+Diese Phase umfasst verschiedene Außeneinsätze zur Erkundung des umliegenden Territoriums, die auf die Kartierung neuer Quadranten und die Erfassung lokaler Lebensformen in nicht-urbanen Kontexten abzielen.
 
-Als sekundäres Ziel sieht die Mission die Überwachung der Silvesterfeierlichkeiten vor, ein globales zeitliches Synchronisationsereignis, bei dem die terranische Bevölkerung den Abschluss eines vollständigen Orbits um ihren Stern feiert. Diese Analyse ist entscheidend für das Verständnis der linearen Zeitwahrnehmung und der Schwankungen des kollektiven Enthusiasmus während des finalen Countdowns.
+Als Sekundärziel sieht die Mission die Überwachung der Neujahrsfeierlichkeiten vor, ein globales zeitliches Synchronisationsereignis, bei dem die Erdbevölkerung den Abschluss eines vollständigen Orbits um ihren Stern feiert. 
+Diese Analyse ist entscheidend für das Verständnis der linearen Zeitwahrnehmung und der während des finalen Countdowns registrierten kollektiven Enthusiasmusfluktuationen.
 
-Das operative Protokoll umfasst zudem Mobilitätstests auf kristallinem Niederschlag und vereisten Oberflächen: Insbesondere werden Gleitmanöver mit Trägheitsantrieb auf Gravitationsvektoren (Schlittenfahren) und Tests zur unterstützten Fortbewegung auf reibungsarmen Oberflächen (Eislaufen) durchgeführt.
+Das Einsatzprotokoll umfasst ferner Mobilitätstests auf kristallinen Niederschlägen und vereisten Oberflächen: Insbesondere werden Gleitmanöver mit Trägheitsantrieb auf Gravitationsvektoren (Schlitten) 
+und Tests zur unterstützten Fortbewegung auf reibungsarmen Oberflächen (Schlittschuhlaufen) durchgeführt.
 
 Die Wiederaufnahme der regulären Subraumkommunikation ist für den 7. Januar 2026 geplant.
 
@@ -16,33 +21,46 @@ Wissenschaftsoffizier auf Mission
 
 --------------------------------------------------------------------------------------------------------------
 
-Scientific Lieutenant's Log, Stardate -297023.49036022316
+Science Officer's Log, Stardate -297023.49036022316
 
-The crew and the Scientific Lieutenant are currently engaged in a critical external observation mission.
+At present, the crew of the FDM-8107 and the Science Officer are engaged in a critical external observation mission.
 
-The primary objective consists of an anthropological study of the terrestrial holiday known as "Christmas": a complex socio-cultural phenomenon involving the temporary suspension of ordinary productive activities in favor of community aggregation protocols. The analysis will focus on the massive distribution of artifacts and the enhancement of resource exchange systems, monitoring how the transfer of material goods influences bio-social bonds and affinity hierarchies among the planet's sentient units.
+The primary objective consists of an anthropological study of the Earth holiday known as "Christmas" at the installations of a social formation previously unknown to the Lieutenant: 
+a complex socio-cultural phenomenon involving the temporary suspension of ordinary productive activities in favor of community aggregation protocols. 
+The analysis will focus on the massive distribution of artifacts and the enhancement of resource exchange systems, monitoring how the transfer of material goods influences bio-social bonds and affinity hierarchies among the planet's sentient units. 
+This phase will include various away missions for the exploration of the surrounding territory, aimed at mapping new quadrants and detecting local life forms in non-urban contexts.
 
-As a secondary objective, the mission includes monitoring New Year's Eve celebrations, a global temporal synchronization event where the terrestrial population celebrates the completion of a full orbit around their star. This analysis is crucial for understanding the linear perception of time and the fluctuations in collective enthusiasm recorded during the final countdown.
+As a secondary objective, the mission involves monitoring New Year's celebrations, a global temporal synchronization event in which the Earth's population celebrates the completion of a full orbit around its star. 
+This analysis is crucial for understanding the linear perception of time and the fluctuations in collective enthusiasm recorded during the final countdown.
 
-The operational protocol also includes mobility tests on crystalline precipitation and icy surfaces: specifically, inertial propulsion sliding maneuvers on gravitational vectors (sledding) and assisted locomotion tests on low-friction surfaces (skating) will be performed.
+The operational protocol also includes mobility tests on crystalline precipitation and frozen surfaces: specifically, inertial propulsion sliding maneuvers on gravitational vectors (sledding) 
+and assisted locomotion tests on low-friction surfaces (skating) will be performed.
 
-Regular subspace communications are scheduled to resume on January 7, 2026.
+The resumption of regular subspace communications is scheduled for January 7, 2026.
 
 Live long and prosper.
 
-Science Officer on mission
+Science Officer on Mission
 
 -------------------------------------------------------------------------------------------------------------
 
+
 Log del Tenente Scientifico, Data Stellare -297023.49036022316
 
-Al momento, l'equipaggio e il tenente scientifico sono impegnati in una missione critica di osservazione esterna.
+Al momento, l’equipaggio della FDM-8107 e il tenente scientifico sono impegnati in una missione critica di osservazione esterna.
 
-L'obiettivo primario consiste nello studio antropologico della festività terrestre del "Natale": un complesso fenomeno socio-culturale che prevede la temporanea sospensione delle attività produttive ordinarie in favore di protocolli di aggregazione comunitaria. L'analisi si concentrerà sulla distribuzione massiva di manufatti e sul potenziamento dei sistemi di scambio di risorse, monitorando come il trasferimento di beni materiali influenzi i legami bio-sociali e le gerarchie di affinità tra le unità senzienti del pianeta.
+L'obiettivo primario consiste nello studio antropologico della festività terrestre del "Natale" presso le installazioni di una formazione sociale finora sconosciuta al tenente: 
+un complesso fenomeno socio-culturale che prevede la temporanea sospensione delle attività produttive ordinarie in favore di protocolli di aggregazione comunitaria. L'analisi si 
+concentrerà sulla distribuzione massiva di manufatti e sul potenziamento dei sistemi di scambio di risorse, monitorando come il trasferimento di beni materiali influenzi i 
+legami bio-sociali e le gerarchie di affinità tra le unità senzienti del pianeta. Tale fase includerà svariate missioni di sbarco per l’esplorazione del territorio circostante, 
+volte alla mappatura di nuovi quadranti e al rilevamento di forme di vita locali in contesti non urbani.
 
-Come obiettivo secondario, la missione prevede il monitoraggio delle celebrazioni di Capodanno, un evento di sincronizzazione temporale globale in cui la popolazione terrestre celebra il completamento di un'orbita completa attorno alla propria stella. Tale analisi è cruciale per comprendere la percezione lineare del tempo e le fluttuazioni di entusiasmo collettivo registrate durante il countdown finale.
+Come obiettivo secondario, la missione prevede il monitoraggio delle celebrazioni di Capodanno, un evento di sincronizzazione temporale globale in cui la popolazione terrestre 
+celebra il completamento di un'orbita completa attorno alla propria stella. Tale analisi è cruciale per comprendere la percezione lineare del tempo e le fluttuazioni di entusiasmo collettivo 
+registrate durante il countdown finale.
 
-Il protocollo operativo include inoltre test di mobilità su precipitazioni cristalline e superfici ghiacciate: nello specifico, verranno eseguite manovre di scivolamento a propulsione inerziale su vettori gravitazionali (slitta) e test di locomozione assistita su superfici ad attrito ridotto (pattinaggio).
+Il protocollo operativo include inoltre test di mobilità su precipitazioni cristalline e superfici ghiacciate: nello specifico, verranno eseguite manovre di scivolamento a propulsione inerziale su vettori gravitazionali (slitta)
+e test di locomozione assistita su superfici ad attrito ridotto (pattinaggio).
 
 La ripresa delle regolari comunicazioni subspaziali è programmata per il 7 gennaio 2026.
 
